@@ -1,0 +1,7 @@
+node_modules/
+server/data/
+server/.env
+client/dist/
+local-triposr/venv/
+local-triposr/TripoSR/
+local-triposr/__pycache__/

@@ -1,0 +1,20 @@
+# PyTorch is installed separately by setup.ps1 (needs the CUDA-specific
+# index URL). Everything else installs from this file.
+
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+transformers==4.44.2
+huggingface_hub==0.24.6
+einops==0.8.0
+omegaconf==2.3.0
+Pillow==10.4.0
+numpy==1.26.4
+trimesh==4.4.9
+pygltflib==1.16.2
+rembg==2.0.59
+onnxruntime==1.19.2
+xatlas==0.0.9
+moderngl==5.10.0
+imageio==2.35.1
+imageio-ffmpeg==0.5.1
